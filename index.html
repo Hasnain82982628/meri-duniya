@@ -3,195 +3,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HASNAIN HACKER MENU - 50 TOOLS</title>
-<style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#000;color:#fff;text-align:center;padding:15px}
-h1{color:#00ff00;font-size:28px;text-shadow:0 0 15px #00ff00}
-p{color:#aaa;margin:8px 0 15px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:600px;margin:auto}
-button{background:#111;border:2px solid #00ff00;color:#fff;padding:14px 5px;border-radius:12px;font-size:14px;font-weight:bold;cursor:pointer}
-button:active{background:#00ff00;color:#000}
-.footer{margin-top:20px;color:#00ff00;font-weight:bold}
-</style>
-</head>
-<body>
-<h1>HASNAIN HACKER MENU</h1>
-<h1 style="font-size:20px">50 TOOLS 👑</h1>
-<p>By Hasnain - Karachi Ka No.1 Coder 🔥</p>
-<div class="grid" id="box"></div>
-<div class="footer">Made By HASNAIN ❤️</div>
-
-<script>
-let tools=[
-"1. Age Calculator","2. Calculator","3. BMI Calculator","4. Dice Roller 🎲","5. Coin Flip 🪙","6. Random Number","7. Password Generator 🔑","8. Love Calculator ❤️","9. Lucky Number 🍀","10. Days Counter","11. Stopwatch ⏱️","12. Timer","13. Joke Box 😂","14. Shayari ❤️","15. Quotes ✨","16. Name Meaning","17. Zodiac Star","18. Future Predictor 🔮","19. Rock Paper Scissors ✂️","20. Guess Number Game","21. BMI + Health","22. Namaz Time Reminder","23. Cricket Score Predictor 🏏","24. Fake Hacking 💻","25. Hacker Typing","26. Fake Virus Prank 😱","27. Instagram Bio Maker","28. Stylish Name Maker","29. Whatsapp Status","30. About Hasnain 👑","31. Roast Generator 🔥","32. DP Caption","33. PUBG Name Style 🎮","34. TikTok Bio Maker","35. Attitude Shayari 😎","36. Truth or Dare","37. Dosti Test 🤝","38. Kaun Wafadar?","39. Aaj Ka Mood","40. Lucky Color 🎨","41. Age in Days","42. Exam % Predictor 📚","43. Secret Message 🤫","44. Whatsapp Prank Msg","45. Cricket Predictor 🏏","46. Lucky Day","47. Crush Finder 😍","48. Best Friend Test","49. VIP Shayari","50. Hasnain VIP Zone 👑"
-];
-let box=document.getElementById("box");
-tools.forEach((t,i)=>{
-  let b=document.createElement("button");
-  b.innerText=t;
-  b.onclick=()=>run(i+1);
-  box.appendChild(b);
-});
-function run(n){
-  if(n==1){let y=prompt("Apni birth year likho:"); if(y) alert("Tumhari age: "+(2026-y)+" saal");}
-  else if(n==2){let a=+prompt("Pehla number:"); let b=+prompt("Dusra number:"); alert("Jama: "+(a+b)+" | Minus: "+(a-b)+" | Zarb: "+(a*b));}
-  else if(n==3){let w=+prompt("Wazan (kg):"); let h=+prompt("Height (meter me, jaise 1.7):"); alert("Tumhara BMI: "+(w/(h*h)).toFixed(1));}
-  else if(n==4){alert("Dice: "+(Math.floor(Math.random()*6)+1)+" 🎲");}
-  else if(n==5){alert(Math.random()>0.5?"Heads 🪙":"Tails 🪙");}
-  else if(n==6){alert("Random Number: "+Math.floor(Math.random()*100)+1);}
-  else if(n==7){let chars="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890@#$"; let p=""; for(let i=0;i<10;i++) p+=chars[Math.floor(Math.random()*chars.length)]; alert("Tumhara Strong Password: "+p);}
-  else if(n==8){let a=prompt("Apna naam:"); let b=prompt("Crush ka naam:"); alert(a+" ❤️ "+b+" = "+(Math.floor(Math.random()*41)+60)+"% Love!");}
-  else if(n==9){alert("Tumhara Lucky Number: "+(Math.floor(Math.random()*99)+1));}
-  else if(n==10){let d=prompt("Kis date tak? (jaise 2027-01-01)"); alert("Check karo calendar me! Tumhara din aa raha hai!");}
-  else if(n==11){alert("Stopwatch shuru! 10 tak gino aur wapas aao 😂");}
-  else if(n==12){alert("Timer set! 1 minute baad pani pee lena!");}
-  else if(n==13){let j=["Teacher: Homework kyu nahi kiya? Bacha: Sir net nahi tha, dimag bhi nahi tha 😂","Dost: Tu itna smart kyu hai? Main: Hasnain ki website use karta hun 😎","Mobile gir gaya to dil toota, charger mila to dil jura ❤️"]; alert(j[Math.floor(Math.random()*j.length)]);}
-  else if(n==14){let s=["Teri yaad me humne chai bhi thandi pee li ❤️","Dil se dil tak baat hai, Hasnain sab ka yaar hai 😎"]; alert(s[Math.floor(Math.random()*s.length)]);}
-  else if(n==15){alert("Mehnat itni khamoshi se karo ke kamyabi shor macha de! 🔥");}
-  else if(n==16){let nm=prompt("Apna naam likho:"); alert(nm+" ka matlab: Bahut Acha Insaan, Sab ka Dost 👑");}
-  else if(n==17){let m=prompt("Apna birth month (1-12):"); alert("Tumhara Star: "+["Capricorn","Aquarius","Pisces","Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius"][m-1]+" ✨");}
-  else if(n==18){alert("Bhavishya: Tum bahut bade aadmi banoge! Hasnain ki dua hai! 🔮");}
-  else if(n==19){let c=["Rock","Paper","Scissors"][Math.floor(Math.random()*3)]; let u=prompt("Rock / Paper / Scissors likho:"); alert("Computer: "+c+" | Tum: "+u);}
-  else if(n==20){let num=Math.floor(Math.random()*10)+1; let g=prompt("1 se 10 me number socho:"); alert(g==num?"JEET GAYE! 🎉 Number "+num+" tha":"Haar gaye! Number "+num+" tha");}
-  else if(n==21){alert("Roz 8 glass pani piyo, Hasnain ki sehat tip! 💪");}
-  else if(n==22){alert("5 waqt Namaz parho, kamyabi milegi! 🤲");}
-  else if(n==23){alert("Aaj Pakistan jeetega! InshaAllah! 🏏🇵🇰");}
-  else if(n==24){let i=0; let t=setInterval(()=>{document.body.innerHTML="<h1 style='color:lime;padding:50px'>HACKING... "+(i+=10)+"%</h1>"; if(i>=100){clearInterval(t); location.reload();}},300);}
-  else if(n==25){alert("Hacker Mode ON... bas mazak hai 😂");}
-  else if(n==26){alert("⚠️ VIRUS DETECTED!... Mazak hai jani 😂😂");}
-  else if(n==27){alert("Bio Idea: 👑 | Karachi Boy | Attitude King | Hasnain Fan 😎");}
-  else if(n==28){let nm=prompt("Naam likho:"); alert("Stylish: ★彡["+nm+"]彡★");}
-  else if(n==29){alert("Status: Zindagi ek game hai, aur main iska PRO player hun! 🎮");}
-  else if(n==30){alert("HASNAIN - Karachi Ka No.1 Coder 👑 | Is website ka malik!");}
-  else if(n==31){alert("Roast: Teri shakal dekh ke WiFi bhi disconnect ho jata hai 😂🔥");}
-  else if(n==32){alert("DP Caption: Smile karo, duniya jalegi! 😎🔥");}
-  else if(n==33){let nm=prompt("PUBG naam:"); alert("PUBG Style: 乡"+nm+"乂丨");}
-  else if(n==34){alert("TikTok Bio: Follow karo, warna Hasnain naraz ho jayega 😂");}
-  else if(n==35){alert("Attitude: Hum jhukte nahi, jhukate hain! 😎");}
-  else if(n==36){alert(Math.random()>0.5?"TRUTH: Apne crush ka naam batao 😍":"DARE: Hasnain ko 5 star do 😂");}
-  else if(n==37){alert("Dosti Test: "+(Math.floor(Math.random()*30)+70)+"% Pakki Dosti! 🤝");}
-  else if(n==38){alert("Sab se wafadar: Tumhara Best Friend! ❤️");}
-  else if(n==39){let m=["Happy 😊","Full Energy 🔥","Thora Thaka 😴","Romantic ❤️"]; alert("Aaj ka Mood: "+m[Math.floor(Math.random()*m.length)]);}
-  else if(n==40){let c=["Green","Black","Red","Blue","White"]; alert("Tumhara Lucky Color: "+c[Math.floor(Math.random()*c.length)]);}
-  else if(n==41){let y=prompt("Birth year:"); alert("Tum is duniya me takreeban "+((2026-y)*365)+" din se ho!");}
-  else if(n==42){alert("Exam me tumhe "+(Math.floor(Math.random()*20)+80)+"% aayenge! Mehnat karo!");}
-  else if(n==43){let s=prompt("Secret likho:"); alert("Secret save ho gaya! Kisi ko mat batana 🤫");}
-  else if(n==44){alert("Prank Msg copy karo: 'Mama ne tumhara rishta pakka kar diya hai 😂'");}
-  else if(n==45){alert("Cricket: Aaj Babar 100 marega! 🏏");}
-  else if(n==46){alert("Tumhara Lucky Day: Jummah (Friday) ✨");}
-  else if(n==47){let c=prompt("Apna naam:"); alert(c+" ka crush tumhe chupke se dekhta hai 😍");}
-  else if(n==48){alert("Best Friend Test: 99% - Tumhara dost sacha hai!");}
-  else if(n==49){alert("VIP Shayari: Hasnain jahan khara ho jaye, wahan mehfil shuru ho jati hai 👑");}
-  else if(n==50){alert("VIP ZONE 👑 Welcome Hasnain! Tum is website ke KING ho!");}
-}
-</script>
-</body>
-</html>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HASNAIN FUN ZONE - 60 TOOLS</title>
-<style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#000;color:#fff;text-align:center;padding:15px}
-h1{color:#00ff00;font-size:27px;text-shadow:0 0 15px #00ff00}
-p{color:#aaa;margin:8px 0 15px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:600px;margin:auto}
-button{background:#111;border:2px solid #00ff00;color:#fff;padding:14px 5px;border-radius:12px;font-size:14px;font-weight:bold;cursor:pointer}
-button:active{background:#00ff00;color:#000}
-.fun{background:#220022;border-color:#ff00ff !important}
-.footer{margin-top:20px;color:#00ff00;font-weight:bold}
-</style>
-</head>
-<body>
-<h1>HASNAIN FUN ZONE 😂</h1>
-<h1 style="font-size:20px">60 MAZE WALE TOOLS 🔥</h1>
-<p>By Hasnain - Karachi Ka Funny King 👑</p>
-<div class="grid" id="box"></div>
-<div class="footer">Made By HASNAIN ❤️</div>
-<script>
-let tools=[
-"1. Age Calculator","2. Calculator","3. BMI","4. Dice 🎲","5. Coin Flip 🪙","6. Random Number","7. Password Gen 🔑","8. Love Calculator ❤️","9. Lucky Number","10. Days Counter","11. Stopwatch","12. Timer","13. Joke Box 😂","14. Shayari ❤️","15. Quotes ✨","16. Name Meaning","17. Zodiac","18. Future Predictor 🔮","19. Rock Paper Scissors","20. Guess Number","21. Namaz Reminder 🤲","22. Cricket Predictor 🏏","23. Fake Hacking 💻","24. Hacker Typing","25. Fake Virus 😱","26. Insta Bio Maker","27. Stylish Name","28. Whatsapp Status","29. Roast Generator 🔥","30. About Hasnain 👑","31. DP Caption","32. PUBG Name 🎮","33. TikTok Bio","34. Attitude Shayari 😎","35. Truth or Dare","36. Dosti Test 🤝","37. Kaun Wafadar?","38. Aaj Ka Mood","39. Lucky Color","40. Age in Days","41. Exam Predictor 📚","42. Secret Msg 🤫","43. Whatsapp Prank","44. Crush Finder 😍","45. Best Friend Test","46. VIP Shayari","47. Lucky Day","48. PUBG Prank","49. Chappal Predictor 😂","50. VIP Zone 👑","51. Girlfriend Prank 😍","52. Mama Se Bachao 😱","53. Roast Battle 🔥","54. Kaun Chor Hai? 🕵️","55. Ex Ka Msg Prank 💔","56. Kaun Kanjoos? 💸","57. Shadi Kab Hogi? 💍","58. Bhoot Hai? 👻","59. Hasnain Fan Test 👑","60. Sab Se Bara Pagal 😂"
-];
-let box=document.getElementById("box");
-tools.forEach((t,i)=>{
-let b=document.createElement("button"); b.innerText=t;
-if(i>=50) b.className="fun";
-b.onclick=()=>run(i+1); box.appendChild(b);
-});
-function run(n){
-if(n==1){let y=prompt("Birth year:"); if(y) alert("Age: "+(2026-y));}
-else if(n==2){let a=+prompt("Pehla number:"); let b=+prompt("Dusra:"); alert("Jama: "+(a+b));}
-else if(n==3){let w=+prompt("Wazan kg:"); let h=+prompt("Height meter:"); alert("BMI: "+(w/(h*h)).toFixed(1));}
-else if(n==4){alert("Dice: "+(Math.floor(Math.random()*6)+1));}
-else if(n==5){alert(Math.random()>0.5?"Heads":"Tails");}
-else if(n==6){alert("Number: "+(Math.floor(Math.random()*100)+1));}
-else if(n==7){let c="ABCabc123@#$"; let p=""; for(let i=0;i<10;i++) p+=c[Math.floor(Math.random()*c.length)]; alert("Password: "+p);}
-else if(n==8){let a=prompt("Apna naam:"); let b=prompt("Crush ka naam:"); alert(a+" ❤️ "+b+" = "+(Math.floor(Math.random()*41)+60)+"%");}
-else if(n==9){alert("Lucky: "+(Math.floor(Math.random()*99)+1));}
-else if(n==10){alert("Din ginna shuru! Jaldi aayega!");}
-else if(n==11){alert("Stopwatch ON! 10 tak gino 😂");}
-else if(n==12){alert("Timer: 1 min baad pani peena!");}
-else if(n==13){let j=["Teacher: Homework? Bacha: Sir net nahi tha 😂","Mobile gira to dil toota, charger mila to dil jura ❤️","Dost: Tu smart kyu hai? Main: Hasnain ki site use karta hun 😎"]; alert(j[Math.floor(Math.random()*j.length)]);}
-else if(n==14){alert("Teri yaad me chai bhi thandi pee li ❤️");}
-else if(n==15){alert("Mehnat khamoshi se karo, kamyabi shor machayegi 🔥");}
-else if(n==16){let nm=prompt("Naam:"); alert(nm+" = Bahut Acha Insaan 👑");}
-else if(n==17){let m=prompt("Month 1-12:"); alert("Star: "+["Capricorn","Aquarius","Pisces","Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius"][m-1]);}
-else if(n==18){alert("Bhavishya: Tum bade aadmi banoge! 🔮");}
-else if(n==19){let c=["Rock","Paper","Scissors"][Math.floor(Math.random()*3)]; let u=prompt("Rock/Paper/Scissors:"); alert("Computer: "+c);}
-else if(n==20){let num=Math.floor(Math.random()*10)+1; let g=prompt("1-10:"); alert(g==num?"JEET GAYE! "+num:"Haar! Tha "+num);}
-else if(n==21){alert("5 waqt Namaz parho 🤲");}
-else if(n==22){alert("Aaj Pakistan jeetega! 🇵🇰🏏");}
-else if(n==23){let i=0; let t=setInterval(()=>{document.body.innerHTML="<h1 style='color:lime;padding:50px'>HACKING... "+(i+=10)+"%</h1>"; if(i>=100){clearInterval(t); location.reload();}},300);}
-else if(n==24){alert("Hacker Mode ON... mazak hai 😂");}
-else if(n==25){alert("⚠️ VIRUS!... Mazak hai jani 😂");}
-else if(n==26){alert("Bio: 👑 Karachi Boy | Attitude King | Hasnain Fan 😎");}
-else if(n==27){let nm=prompt("Naam:"); alert("★彡["+nm+"]彡★");}
-else if(n==28){alert("Status: Zindagi game hai, main PRO player hun 🎮");}
-else if(n==29){alert("Roast: Teri shakal dekh ke WiFi disconnect ho jata hai 😂🔥");}
-else if(n==30){alert("HASNAIN - Karachi Ka No.1 Coder 👑");}
-else if(n==31){alert("DP Caption: Smile karo, duniya jalegi 😎🔥");}
-else if(n==32){let nm=prompt("PUBG naam:"); alert("乡"+nm+"乂");}
-else if(n==33){alert("TikTok Bio: Follow karo warna Hasnain naraz 😂");}
-else if(n==34){alert("Attitude: Hum jhukte nahi, jhukate hain 😎");}
-else if(n==35){alert(Math.random()>0.5?"TRUTH: Crush ka naam batao 😍":"DARE: Hasnain ko 5 star do 😂");}
-else if(n==36){alert("Dosti: "+(Math.floor(Math.random()*30)+70)+"% Pakki 🤝");}
-else if(n==37){alert("Sab se wafadar: Tumhara Best Friend ❤️");}
-else if(n==38){let m=["Happy 😊","Full Energy 🔥","Thaka 😴","Romantic ❤️"]; alert(m[Math.floor(Math.random()*m.length)]);}
-else if(n==39){let c=["Green","Black","Red","Blue"]; alert("Lucky Color: "+c[Math.floor(Math.random()*c.length)]);}
-else if(n==40){let y=prompt("Birth year:"); alert("Tum "+((2026-y)*365)+" din se ho!");}
-else if(n==41){alert("Exam: "+(Math.floor(Math.random()*20)+80)+"% aayenge!");}
-else if(n==42){let s=prompt("Secret likho:"); alert("Secret save! Kisi ko mat batana 🤫");}
-else if(n==43){alert("Prank Msg: 'Mama ne rishta pakka kar diya 😂' - copy kar ke bhejo!");}
-else if(n==44){let c=prompt("Naam:"); alert(c+" ka crush chupke dekhta hai 😍");}
-else if(n==45){alert("Best Friend: 99% Sacha!");}
-else if(n==46){alert("VIP Shayari: Hasnain jahan khara ho, mehfil shuru 👑");}
-else if(n==47){alert("Lucky Day: Friday ✨");}
-else if(n==48){alert("PUBG Prank: Tumhari ID ban hone wali hai... Mazak hai 😂");}
-else if(n==49){alert("Chappal Predictor: Aaj 2 chappal parne wali hain 😂🩴");}
-else if(n==50){alert("VIP ZONE 👑 Welcome Hasnain! KING ho tum!");}
-else if(n==51){let nm=prompt("Dost ka naam jisko darana hai:"); alert(nm+" ko bhejo: 'Baby tumhari yaad aa rahi hai 😍' - phir uska reaction dekho 😂");}
-else if(n==52){alert("ALERT! Mama aa rahi hain! Mobile chupao! 😱📱 Bhaago!");}
-else if(n==53){let r=["Tu itna slow hai ke kachua bhi tujhe overtake kar le 😂","Teri English sun ke Google Translate bhi haar maan le 😂","Tu jab hasta hai to WiFi bhi ruk jata hai 😂🔥"]; alert(r[Math.floor(Math.random()*r.length)]);}
-else if(n==54){let p=prompt("Doston ke naam comma se likho:"); let arr=p.split(","); alert("CHOR PAKRA GAYA! 🕵️ Chor hai: "+arr[Math.floor(Math.random()*arr.length)]+" 😂");}
-else if(n==55){alert("Prank: 'Ex ne tumhe yaad kiya hai 💔' - dost ko bhejo aur maza dekho!");}
-else if(n==56){let d=prompt("Dost ka naam:"); alert(d+" kanjoos hai "+(Math.floor(Math.random()*40)+60)+"% 😂💸 Chai bhi nahi pilata!");}
-else if(n==57){let a=prompt("Apni age:"); alert("Tumhari shadi "+(Math.floor(Math.random()*10)+2)+" saal baad hogi! 💍 Dulhan/dulha bahut acha hoga!");}
-else if(n==58){alert(Math.random()>0.5?"👻 BHOOT TUMHARE PEECHE HAI! Bhaago!!":"Koi bhoot nahi, tum hi sab se bade bhoot ho 😂👻");}
-else if(n==59){let s=prompt("Hasnain ko kitne star doge 1-5?"); alert(s>=5?"Tum PAKKE Fan ho 👑❤️":"Thora aur pyaar dikhao 😂");}
-else if(n==60){let nm=prompt("Naam:"); alert("Sab se bara pagal: "+nm+" 😂😂😂 Khud hi maan gaya!");}
-}
-</script>
-</body>
-</html>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>HASNAIN FUN ZONE - 200 TOOLS</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
@@ -216,6 +27,40 @@ button:active{background:#00ff00;color:#000}
 let tools=[
 "1. Age Calculator","2. Calculator","3. BMI","4. Dice 🎲","5. Coin Flip 🪙","6. Random Number","7. Password Gen 🔑","8. Love Calculator ❤️","9. Lucky Number","10. Days Counter","11. Stopwatch","12. Timer","13. Joke Box 😂","14. Shayari ❤️","15. Quotes ✨","16. Name Meaning","17. Zodiac","18. Future Predictor 🔮","19. Rock Paper Scissors","20. Guess Number","21. Namaz Reminder 🤲","22. Cricket Predictor 🏏","23. Fake Hacking 💻","24. Hacker Typing","25. Fake Virus 😱","26. Insta Bio Maker","27. Stylish Name","28. Whatsapp Status","29. Roast Generator 🔥","30. About Hasnain 👑","31. DP Caption","32. PUBG Name 🎮","33. TikTok Bio","34. Attitude Shayari 😎","35. Truth or Dare","36. Dosti Test 🤝","37. Kaun Wafadar?","38. Aaj Ka Mood","39. Lucky Color","40. Age in Days","41. Exam Predictor 📚","42. Secret Msg 🤫","43. Whatsapp Prank","44. Crush Finder 😍","45. Best Friend Test","46. VIP Shayari","47. Lucky Day","48. PUBG Prank","49. Chappal Predictor 😂","50. VIP Zone 👑",
 "51. Girlfriend Prank 😍","52. Mama Se Bachao 😱","53. Roast Battle 🔥","54. Kaun Chor Hai? 🕵️","55. Ex Ka Msg Prank 💔","56. Kaun Kanjoos? 💸","57. Shadi Kab Hogi? 💍","58. Bhoot Hai? 👻","59. Hasnain Fan Test 👑","60. Sab Se Bara Pagal 😂","61. Kaun Jhoota Hai? 🤥","62. Kis Se Shadi? 💒","63. Kitne Bache? 👶","64. Aaj Pitai Hogi? 🩴","65. Teacher Ka Roast","66. Best Chor Dost","67. Kaun Sab Se Ameer? 💰","68. Kaun Sab Se Kanjoos 2","69. Love Letter Maker ❤️","70. Breakup Shayari 💔","71. Dosti Shayari 🤝","72. Maa Ka Pyaar ❤️","73. Papa Ka Gussa 😡","74. Bhai Ka Roast","75. Behen Ka Roast","76. Dost Ka Roast","77. Crush Ka Roast 😂","78. Ex Ka Roast 🔥","79. Khud Ka Roast 😂","80. Hasnain Ka Roast 👑","81. Kaun Smart Hai? 🧠","82. Kaun Pagal Hai? 🤪","83. Kaun Bhooka Hai? 🍔","84. Kaun Sota Hai? 😴","85. Kaun Padhaku Hai? 📚","86. Kaun Gamer Hai? 🎮","87. Kaun TikToker Hai?","88. Kaun Singer Hai? 🎤","89. Kaun Dancer Hai? 💃","90. Kaun Hero Hai? 🦸","91. Kaun Villain Hai? 🦹","92. Kaun Bhoot Hai? 👻","93. Kaun Chor Hai 2?","94. Kaun Jasoos Hai?","95. Kaun Lover Hai? ❤️","96. Kaun Single Hai?","97. Kaun Mingle Hai?","98. Kaun Shaadi Shuda?","99. Kaun Fail Hoga? 😂","100. Kaun Top Karega? 🏆",
-"101. Future Dulhan 👰","102. Future Dulha 🤵","103. Shadi Ka Card 💌","104. Honeymoon Kahan? ✈️","105. Pehla Bacha Kab?","106. Sasural Kaisa? 😂","107. Dahej Kitna? 💸","108. Barat Kab? 🎉","109. Mehndi Song 🎶","110. Dulhan Ka Naam","111. Love Marriage? ❤️","112. Arrange Marriage?","113. Crush Se Shadi? 😍","114. Aaj Ka Pyaar ❤️","115. Kal Ka Pyaar","116. Ex Wapas Aayega? 💔","117. Crush Reply Karega?","118. Block Kab Hoga? 🚫","119. Unblock Kab?","120. Setting Kab Hogi? 😍","121. PUBG Winner? 🎮","122. Free Fire Winner?","123. Cricket King? 🏏","124. Football King? ⚽","125. Ludo King? 🎲","126. Car Race Winner? 🏎️","127. Bike Race? 🏍️","128. Kaun Je
-  
-
+"101. Future Dulhan 👰","102. Future Dulha 🤵","103. Shadi Ka Card 💌","104. Honeymoon Kahan? ✈️","105. Pehla Bacha Kab?","106. Sasural Kaisa? 😂","107. Dahej Kitna? 💸","108. Barat Kab? 🎉","109. Mehndi Song 🎶","110. Dulhan Ka Naam","111. Love Marriage? ❤️","112. Arrange Marriage?","113. Crush Se Shadi? 😍","114. Aaj Ka Pyaar ❤️","115. Kal Ka Pyaar","116. Ex Wapas Aayega? 💔","117. Crush Reply Karega?","118. Block Kab Hoga? 🚫","119. Unblock Kab?","120. Setting Kab Hogi? 😍","121. PUBG Winner? 🎮","122. Free Fire Winner?","123. Cricket King? 🏏","124. Football King? ⚽","125. Ludo King? 🎲","126. Car Race Winner? 🏎️","127. Bike Race? 🏍️","128. Kaun Jeetega? 🏆","129. Kaun Harega? 😂","130. Aaj Ka Match?","131. Babar Kitne Run? 🏏","132. Rizwan Out? 😂","133. Pakistan Jeetega? 🇵🇰","134. India Harega? 😂","135. Trophy Kiski? 🏆","136. Man Of Match?","137. Best Bowler?","138. Best Batsman?","139. Best Fielder?","140. Best Captain? 👑",
+"141. Bhoot Ka Naam 👻","142. Bhoot Kahan Hai?","143. Bhoot Se Dosti?","144. Churail Ka Msg 👻","145. Jin Ka Number 🧞","146. Jadugar Ka Jadu 🪄","147. Taweez Wala 😂","148. Nazar Utaro 🧿","149. Aaj Darna Hai? 😱","150. Raat Ko Kaun Aayega? 🌙","151. Sapna Kya Aayega? 💭","152. Bhoot Film Dekhu? 🎬","153. Dar Ka Level 😱","154. Kaun Darega?","155. Kaun Bhagega? 🏃","156. Kaun Chillayega?","157. Kaun Royega? 😭","158. Kaun Hasega? 😂","159. Kaun Dance Karega?","160. Kaun Gayega? 🎤",
+"161. Hasnain Ka Fan 2 👑","162. Hasnain Ka Dost? 🤝","163. Hasnain Ka Bhai?","164. Hasnain Ki Power 💪","165. Hasnain Ka Style 😎","166. Hasnain Ka Roast 2","167. Hasnain Ki Shayari","168. Hasnain Ki Website","169. Hasnain Ka Secret 🤫","170. Hasnain Ka Crush 😍","171. Hasnain Ka Gussa 😡","172. Hasnain Ka Pyaar ❤️","173. Hasnain Ka Sapna 💭","174. Hasnain Ka Future 🔮","175. Hasnain Kab Ameer? 💰","176. Hasnain Kab Famous? 🌟","177. Hasnain Ka Car? 🚗","178. Hasnain Ka Ghar? 🏠","179. Hasnain Ka Mobile? 📱","180. Hasnain Ka Game? 🎮",
+"181. Aaj Khana Kya? 🍔","182. Biryani Kab? 🍛","183. Chai Piyo? ☕","184. Pizza Kab? 🍕","185. Burger King? 👑","186. Kaun Khilayega? 💸","187. Kaun Bhookha?","188. Kaun Motu? 😂","189. Kaun Patla?","190. Kaun Lamba?","191. Kaun Chota?","192. Kaun Gora?","193. Kaun Kala? 😂","194. Kaun Sundar? 😍","195. Kaun Smart?","196. Kaun Funny? 😂","197. Kaun Best Hai? 🏆","198. Kaun King Hai? 👑","199. Kaun Queen Hai? 👸","200. HASNAIN IS KING 👑🔥"
+];
+let box=document.getElementById("box");
+tools.forEach((t,i)=>{
+let b=document.createElement("button"); b.innerText=t;
+if(i>=50 && i<100) b.className="fun";
+if(i>=100) b.className="mega";
+b.onclick=()=>run(i+1,t); box.appendChild(b);
+});
+function run(n,t){
+if(n==8){let a=prompt("Apna naam:"); let b=prompt("Crush ka naam:"); alert(a+" ❤️ "+b+" = "+(Math.floor(Math.random()*41)+60)+"% Love!"); return;}
+if(n==23){let i=0; let tm=setInterval(()=>{document.body.innerHTML="<h1 style='color:lime;padding:50px'>HACKING... "+(i+=10)+"%</h1>"; if(i>=100){clearInterval(tm); location.reload();}},300); return;}
+if(n==58){alert(Math.random()>0.5?"👻 BHOOT TUMHARE PEECHE HAI! BHAGOO!!":"Koi bhoot nahi, tum hi sab se bade bhoot ho 😂👻"); return;}
+if(n==52){alert("ALERT! Mama aa rahi hain! Mobile chupao! 😱📱"); return;}
+if(n==60){let nm=prompt("Naam:"); alert("Sab se bara pagal: "+nm+" 😂😂"); return;}
+if(n==200){alert("HASNAIN IS KING 👑🔥 Karachi Ka No.1 Coder! Tumne 200 Tools khol liye!"); return;}
+let names=prompt("Naam likho (ya doston ke naam comma se):");
+if(!names) return;
+let arr=names.split(",");
+let pick=arr[Math.floor(Math.random()*arr.length)];
+let fun=[
+"Result: "+pick+" 😂🔥",
+"Jawab: "+pick+" hi hai! Pakka! 😂",
+"Hasnain kehta hai: "+pick+" jeet gaya! 👑",
+"OMG! "+pick+" ko sab pata chal gaya 😂",
+"Final Answer: "+pick+" - 99% sahi hai! 🔥",
+"Arre wah! "+pick+" to bada kamal ka hai! 😎",
+"Dekho dekho! "+pick+" sharma gaya 😍😂"
+];
+alert("["+t+"]\n\n"+fun[Math.floor(Math.random()*fun.length)]);
+}
+</script>
+</body>
+</html>
