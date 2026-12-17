@@ -1,16 +1,51 @@
+
 <!DOCTYPE html>
 <html>
 <head>
 <title>HASNAIN HACKER MENU</title>
 </head>
-<body style="background:black; color:lime; text-align:center; font-family:monospace;">
-<h1>HASNAIN HACKER MENU - DAY 1</h1>
-<p>1. Calculator</p>
-<p>2. Password Checker</p>
-<p>3. WiFi Scanner</p>
-<p>4. Login System</p>
-<p>5. Virus Prank</p>
-<p>6. Banner</p>
+<body style="background:black;color:lime;text-align:center;font-family:monospace;">
+<h1>HASNAIN HACKER MENU - DAY 2</h1>
+<button onclick="show('calc')" style="background:lime;padding:10px;margin:5px;width:200px;">1. Calculator</button><br>
+<button onclick="show('pass')" style="background:lime;padding:10px;margin:5px;width:200px;">2. Password Checker</button><br>
+<button onclick="show('wifi')" style="background:lime;padding:10px;margin:5px;width:200px;">3. WiFi Scanner</button><br>
+<button onclick="show('login')" style="background:lime;padding:10px;margin:5px;width:200px;">4. Login System</button><br>
+<button onclick="show('virus')" style="background:lime;padding:10px;margin:5px;width:200px;">5. Virus Prank</button><br>
+<button onclick="show('banner')" style="background:lime;padding:10px;margin:5px;width:200px;">6. Banner</button><br>
+<div id="calc" style="display:none;">
+<h2>Calculator</h2>
+<input id="a" type="number" placeholder="Pehla number"><br><br>
+<input id="b" type="number" placeholder="Dusra number"><br><br>
+<button onclick="document.getElementById('ans').innerText='Jawab: '+(Number(document.getElementById('a').value)+Number(document.getElementById('b').value))">Jama Karo +</button>
+<p id="ans"></p>
+</div>
+<div id="pass" style="display:none;">
+<h2>Password Checker</h2>
+<input id="p" type="password" placeholder="Password likho"><br><br>
+<button onclick="let v=document.getElementById('p').value;document.getElementById('pans').innerText=v.length>=8?'STRONG PASSWORD':'KAMZOR HAI, 8 se zyada likho!'">Check Karo</button>
+<p id="pans"></p>
+</div>
+<div id="wifi" style="display:none;">
+<h2>WiFi Scanner</h2>
+<button onclick="document.getElementById('wans').innerText='Mil gaya! Hasnain-WiFi (Full Signal) | PTCL-Home | Zong-4G'">Scan Karo</button>
+<p id="wans"></p>
+</div>
+<div id="login" style="display:none;">
+<h2>Login System</h2>
+<input placeholder="Username: hasnain"><br><br>
+<input type="password" placeholder="Password: 1234"><br><br>
+<button onclick="alert('Welcome Hasnain Bhai! Login Ho Gaya!')">Login</button>
+</div>
+<div id="virus" style="display:none;">
+<h2>Virus Prank</h2>
+<button onclick="alert('VIRUS AA GAYA!!! Mazak tha bhai')">Virus Bhejo</button>
+</div>
+<div id="banner" style="display:none;">
+<h1 style="color:red;">HASNAIN - KARACHI WALA HACKER</h1>
+</div>
 <h3>Made by Hasnain - Karachi Wala!</h3>
+<script>
+function show(id){let d=['calc','pass','wifi','login','virus','banner'];d.forEach(x=>document.getElementById(x).style.display='none');document.getElementById(id).style.display='block';}
+</script>
 </body>
 </html>
