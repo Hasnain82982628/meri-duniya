@@ -1,76 +1,189 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>HASNAIN HACKER MENU - 30 TOOLS</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HASNAIN HACKER MENU - 50 TOOLS</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#000;color:#fff;text-align:center;padding:15px}
+h1{color:#00ff00;font-size:28px;text-shadow:0 0 15px #00ff00}
+p{color:#aaa;margin:8px 0 15px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:600px;margin:auto}
+button{background:#111;border:2px solid #00ff00;color:#fff;padding:14px 5px;border-radius:12px;font-size:14px;font-weight:bold;cursor:pointer}
+button:active{background:#00ff00;color:#000}
+.footer{margin-top:20px;color:#00ff00;font-weight:bold}
+</style>
 </head>
-<body style="background:black;color:lime;text-align:center;font-family:monospace;">
-<h1>HASNAIN HACKER MENU - 30 TOOLS</h1>
-<h3>Karachi Wala Hacker - Hasnain</h3>
-<button onclick="show('t1')" style="background:lime;padding:8px;margin:3px;width:220px;">1. Calculator</button>
-<button onclick="show('t2')" style="background:lime;padding:8px;margin:3px;width:220px;">2. Password Checker</button><br>
-<button onclick="show('t3')" style="background:lime;padding:8px;margin:3px;width:220px;">3. WiFi Scanner</button>
-<button onclick="show('t4')" style="background:lime;padding:8px;margin:3px;width:220px;">4. Login System</button><br>
-<button onclick="show('t5')" style="background:lime;padding:8px;margin:3px;width:220px;">5. Virus Prank</button>
-<button onclick="show('t6')" style="background:lime;padding:8px;margin:3px;width:220px;">6. Banner</button><br>
-<button onclick="show('t7')" style="background:lime;padding:8px;margin:3px;width:220px;">7. Age Calculator</button>
-<button onclick="show('t8')" style="background:lime;padding:8px;margin:3px;width:220px;">8. Love Calculator</button><br>
-<button onclick="show('t9')" style="background:lime;padding:8px;margin:3px;width:220px;">9. Dice</button>
-<button onclick="show('t10')" style="background:lime;padding:8px;margin:3px;width:220px;">10. Coin Toss</button><br>
-<button onclick="show('t11')" style="background:lime;padding:8px;margin:3px;width:220px;">11. Stopwatch</button>
-<button onclick="show('t12')" style="background:lime;padding:8px;margin:3px;width:220px;">12. BMI Calculator</button><br>
-<button onclick="show('t13')" style="background:lime;padding:8px;margin:3px;width:220px;">13. Joke Box</button>
-<button onclick="show('t14')" style="background:lime;padding:8px;margin:3px;width:220px;">14. Live Clock</button><br>
-<button onclick="show('t15')" style="background:lime;padding:8px;margin:3px;width:220px;">15. Notepad</button>
-<button onclick="show('t16')" style="background:lime;padding:8px;margin:3px;width:220px;">16. Color Changer</button><br>
-<button onclick="show('t17')" style="background:lime;padding:8px;margin:3px;width:220px;">17. Password Generator</button>
-<button onclick="show('t18')" style="background:lime;padding:8px;margin:3px;width:220px;">18. Number Guessing Game</button><br>
-<button onclick="show('t19')" style="background:lime;padding:8px;margin:3px;width:220px;">19. Rock Paper Scissors</button>
-<button onclick="show('t20')" style="background:lime;padding:8px;margin:3px;width:220px;">20. To-Do List</button><br>
-<button onclick="show('t21')" style="background:lime;padding:8px;margin:3px;width:220px;">21. PKR to Dollar</button>
-<button onclick="show('t22')" style="background:lime;padding:8px;margin:3px;width:220px;">22. Timer</button><br>
-<button onclick="show('t23')" style="background:lime;padding:8px;margin:3px;width:220px;">23. Quiz</button>
-<button onclick="show('t24')" style="background:lime;padding:8px;margin:3px;width:220px;">24. Name Meaning Prank</button><br>
-<button onclick="show('t25')" style="background:lime;padding:8px;margin:3px;width:220px;">25. Battery Prank</button>
-<button onclick="show('t26')" style="background:lime;padding:8px;margin:3px;width:220px;">26. Fake Hacking</button><br>
-<button onclick="show('t27')" style="background:lime;padding:8px;margin:3px;width:220px;">27. Lucky Number</button>
-<button onclick="show('t28')" style="background:lime;padding:8px;margin:3px;width:220px;">28. Table (Pahara)</button><br>
-<button onclick="show('t29')" style="background:lime;padding:8px;margin:3px;width:220px;">29. Counter</button>
-<button onclick="show('t30')" style="background:lime;padding:8px;margin:3px;width:220px;">30. About Hasnain</button><br>
+<body>
+<h1>HASNAIN HACKER MENU</h1>
+<h1 style="font-size:20px">50 TOOLS 👑</h1>
+<p>By Hasnain - Karachi Ka No.1 Coder 🔥</p>
+<div class="grid" id="box"></div>
+<div class="footer">Made By HASNAIN ❤️</div>
 
-<div id="t1" style="display:none;"><h2>Calculator</h2><input id="a" type="number" placeholder="Pehla"><br><br><input id="b" type="number" placeholder="Dusra"><br><br><button onclick="document.getElementById('ans1').innerText='Jawab: '+(Number(document.getElementById('a').value)+Number(document.getElementById('b').value))">Jama +</button><p id="ans1"></p></div>
-<div id="t2" style="display:none;"><h2>Password Checker</h2><input id="p" type="password" placeholder="Password"><br><br><button onclick="let v=document.getElementById('p').value;document.getElementById('ans2').innerText=v.length>=8?'STRONG':'KAMZOR, 8 se zyada likho'">Check</button><p id="ans2"></p></div>
-<div id="t3" style="display:none;"><h2>WiFi Scanner</h2><button onclick="document.getElementById('ans3').innerText='Mil Gaya! Hasnain-WiFi | PTCL-Home | Zong-4G'">Scan</button><p id="ans3"></p></div>
-<div id="t4" style="display:none;"><h2>Login</h2><input placeholder="Username: hasnain"><br><br><input type="password" placeholder="Password: 1234"><br><br><button onclick="alert('Welcome Hasnain Bhai!')">Login</button></div>
-<div id="t5" style="display:none;"><h2>Virus Prank</h2><button onclick="alert('VIRUS AA GAYA! Mazak tha bhai!')">Virus Bhejo</button></div>
-<div id="t6" style="display:none;"><h1 style="color:red;">HASNAIN - KARACHI WALA HACKER</h1></div>
-<div id="t7" style="display:none;"><h2>Age Calculator</h2><input id="age" type="number" placeholder="Paidaish ka saal likho 2012"><br><br><button onclick="document.getElementById('ans7').innerText='Teri Umar: '+(2026-Number(document.getElementById('age').value))+' Saal'">Check Umar</button><p id="ans7"></p></div>
-<div id="t8" style="display:none;"><h2>Love Calculator</h2><input id="n1" placeholder="Tera Naam"><br><br><input id="n2" placeholder="Uska Naam"><br><br><button onclick="document.getElementById('ans8').innerText='Love: '+Math.floor(Math.random()*100)+'% - Pakka Pyaar Hai!'">Check Love</button><p id="ans8"></p></div>
-<div id="t9" style="display:none;"><h2>Dice</h2><button onclick="document.getElementById('ans9').innerText='Dice: '+(Math.floor(Math.random()*6)+1)">Dice Phenko</button><p id="ans9"></p></div>
-<div id="t10" style="display:none;"><h2>Coin Toss</h2><button onclick="document.getElementById('ans10').innerText=Math.random()>0.5?'HEAD Aaya!':'TAIL Aaya!'">Toss Karo</button><p id="ans10"></p></div>
-<div id="t11" style="display:none;"><h2>Stopwatch</h2><button onclick="let s=0;setInterval(()=>{s++;document.getElementById('ans11').innerText=s+' Second'},1000)">Start</button><p id="ans11"></p></div>
-<div id="t12" style="display:none;"><h2>BMI</h2><input id="w" type="number" placeholder="Wazan KG"><br><br><input id="h" type="number" placeholder="Height Meter me 1.5"><br><br><button onclick="let b=Number(document.getElementById('w').value)/(Number(document.getElementById('h').value)*Number(document.getElementById('h').value));document.getElementById('ans12').innerText='BMI: '+b.toFixed(1)">Check BMI</button><p id="ans12"></p></div>
-<div id="t13" style="display:none;"><h2>Joke Box</h2><button onclick="let j=['Teacher: Homework kahan hai? Bacha: Kutta kha gaya!','Pathan ne mobile pani me dala, bola charge ho raha hai!','Hasnain itna tez hai ke Google us se poochta hai!'];document.getElementById('ans13').innerText=j[Math.floor(Math.random()*j.length)]">Joke Suno</button><p id="ans13"></p></div>
-<div id="t14" style="display:none;"><h2>Live Clock</h2><button onclick="setInterval(()=>{document.getElementById('ans14').innerText=new Date().toLocaleTimeString()},1000)">Clock Chalao</button><p id="ans14"></p></div>
-<div id="t15" style="display:none;"><h2>Notepad</h2><textarea rows="4" cols="30" placeholder="Yahan likho..."></textarea></div>
-<div id="t16" style="display:none;"><h2>Color Changer</h2><button onclick="document.body.style.background=['red','blue','green','purple','orange'][Math.floor(Math.random()*5)]">Rang Badlo</button></div>
-<div id="t17" style="display:none;"><h2>Password Generator</h2><button onclick="document.getElementById('ans17').innerText='Naya Password: Hasnain'+Math.floor(Math.random()*9999)+'!'">Banao</button><p id="ans17"></p></div>
-<div id="t18" style="display:none;"><h2>Number Game - 1 se 10 Socha Hai</h2><input id="g" type="number" placeholder="Andaza"><br><br><button onclick="document.getElementById('ans18').innerText=Number(document.getElementById('g').value)==7?'JEET GAYE! 7 hi tha!':'Galat! Phir Try Karo'">Check</button><p id="ans18"></p></div>
-<div id="t19" style="display:none;"><h2>Rock Paper Scissors</h2><button onclick="let c=['Rock','Paper','Scissors'];document.getElementById('ans19').innerText='Computer ne: '+c[Math.floor(Math.random()*3)]+' chuna!'">Khelo</button><p id="ans19"></p></div>
-<div id="t20" style="display:none;"><h2>To-Do List</h2><input id="todo" placeholder="Kaam likho"><br><br><button onclick="document.getElementById('ans20').innerText+=' ✅ '+document.getElementById('todo').value+' | '">Add Karo</button><p id="ans20"></p></div>
-<div id="t21" style="display:none;"><h2>PKR to Dollar</h2><input id="pkr" type="number" placeholder="PKR likho"><br><br><button onclick="document.getElementById('ans21').innerText='Dollar: $'+(Number(document.getElementById('pkr').value)/278).toFixed(2)">Convert</button><p id="ans21"></p></div>
-<div id="t22" style="display:none;"><h2>Timer - 10 Second</h2><button onclick="let t=10;let x=setInterval(()=>{document.getElementById('ans22').innerText=t+'...';t--;if(t<0){clearInterval(x);document.getElementById('ans22').innerText='TIME UP!'}},1000)">Start Timer</button><p id="ans22"></p></div>
-<div id="t23" style="display:none;"><h2>Quiz - Pakistan ka Capital?</h2><button onclick="alert('SAHI JAWAB! Islamabad!')">Islamabad</button> <button onclick="alert('GALAT!')">Karachi</button> <button onclick="alert('GALAT!')">Lahore</button></div>
-<div id="t24" style="display:none;"><h2>Name Prank</h2><input id="nm" placeholder="Naam likho"><br><br><button onclick="document.getElementById('ans24').innerText=document.getElementById('nm').value+' ka matlab hai: BARA HACKER!'">Matlab Dekho</button><p id="ans24"></p></div>
-<div id="t25" style="display:none;"><h2>Battery Prank</h2><button onclick="document.getElementById('ans25').innerText='Battery: 1% - Jaldi Charger Lagao! Mazak hai!'">Battery Check</button><p id="ans25"></p></div>
-<div id="t26" style="display:none;"><h2>Fake Hacking</h2><button onclick="document.getElementById('ans26').innerText='HACKING... 10%... 50%... 100%... HACK HO GAYA! Mazak tha!'">Hack Karo</button><p id="ans26"></p></div>
-<div id="t27" style="display:none;"><h2>Lucky Number</h2><button onclick="document.getElementById('ans27').innerText='Tera Lucky Number: '+Math.floor(Math.random()*100)">Dekho</button><p id="ans27"></p></div>
-<div id="t28" style="display:none;"><h2>Table</h2><input id="tb" type="number" placeholder="Kis ka pahara? 2"><br><br><button onclick="let n=Number(document.getElementById('tb').value);let s='';for(let i=1;i<=10;i++){s+=n+' x '+i+' = '+n*i+' | ';}document.getElementById('ans28').innerText=s">Banao Table</button><p id="ans28"></p></div>
-<div id="t29" style="display:none;"><h2>Counter</h2><button onclick="let c=Number(document.getElementById('ans29').innerText||0)+1;document.getElementById('ans29').innerText=c">+ Dabao</button><p id="ans29">0</p></div>
-<div id="t30" style="display:none;"><h2>About Hasnain</h2><p>Naam: Hasnain<br>City: Karachi<br>Kaam: Hacker + Coder<br>Website: 30 Tools Wali!</p></div>
-
-<h3>Made by Hasnain - Karachi Wala!</h3>
 <script>
-function show(id){for(let i=1;i<=30;i++){document.getElementById('t'+i).style.display='none';}document.getElementById(id).style.display='block';}
+let tools=[
+"1. Age Calculator","2. Calculator","3. BMI Calculator","4. Dice Roller 🎲","5. Coin Flip 🪙","6. Random Number","7. Password Generator 🔑","8. Love Calculator ❤️","9. Lucky Number 🍀","10. Days Counter","11. Stopwatch ⏱️","12. Timer","13. Joke Box 😂","14. Shayari ❤️","15. Quotes ✨","16. Name Meaning","17. Zodiac Star","18. Future Predictor 🔮","19. Rock Paper Scissors ✂️","20. Guess Number Game","21. BMI + Health","22. Namaz Time Reminder","23. Cricket Score Predictor 🏏","24. Fake Hacking 💻","25. Hacker Typing","26. Fake Virus Prank 😱","27. Instagram Bio Maker","28. Stylish Name Maker","29. Whatsapp Status","30. About Hasnain 👑","31. Roast Generator 🔥","32. DP Caption","33. PUBG Name Style 🎮","34. TikTok Bio Maker","35. Attitude Shayari 😎","36. Truth or Dare","37. Dosti Test 🤝","38. Kaun Wafadar?","39. Aaj Ka Mood","40. Lucky Color 🎨","41. Age in Days","42. Exam % Predictor 📚","43. Secret Message 🤫","44. Whatsapp Prank Msg","45. Cricket Predictor 🏏","46. Lucky Day","47. Crush Finder 😍","48. Best Friend Test","49. VIP Shayari","50. Hasnain VIP Zone 👑"
+];
+let box=document.getElementById("box");
+tools.forEach((t,i)=>{
+  let b=document.createElement("button");
+  b.innerText=t;
+  b.onclick=()=>run(i+1);
+  box.appendChild(b);
+});
+function run(n){
+  if(n==1){let y=prompt("Apni birth year likho:"); if(y) alert("Tumhari age: "+(2026-y)+" saal");}
+  else if(n==2){let a=+prompt("Pehla number:"); let b=+prompt("Dusra number:"); alert("Jama: "+(a+b)+" | Minus: "+(a-b)+" | Zarb: "+(a*b));}
+  else if(n==3){let w=+prompt("Wazan (kg):"); let h=+prompt("Height (meter me, jaise 1.7):"); alert("Tumhara BMI: "+(w/(h*h)).toFixed(1));}
+  else if(n==4){alert("Dice: "+(Math.floor(Math.random()*6)+1)+" 🎲");}
+  else if(n==5){alert(Math.random()>0.5?"Heads 🪙":"Tails 🪙");}
+  else if(n==6){alert("Random Number: "+Math.floor(Math.random()*100)+1);}
+  else if(n==7){let chars="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890@#$"; let p=""; for(let i=0;i<10;i++) p+=chars[Math.floor(Math.random()*chars.length)]; alert("Tumhara Strong Password: "+p);}
+  else if(n==8){let a=prompt("Apna naam:"); let b=prompt("Crush ka naam:"); alert(a+" ❤️ "+b+" = "+(Math.floor(Math.random()*41)+60)+"% Love!");}
+  else if(n==9){alert("Tumhara Lucky Number: "+(Math.floor(Math.random()*99)+1));}
+  else if(n==10){let d=prompt("Kis date tak? (jaise 2027-01-01)"); alert("Check karo calendar me! Tumhara din aa raha hai!");}
+  else if(n==11){alert("Stopwatch shuru! 10 tak gino aur wapas aao 😂");}
+  else if(n==12){alert("Timer set! 1 minute baad pani pee lena!");}
+  else if(n==13){let j=["Teacher: Homework kyu nahi kiya? Bacha: Sir net nahi tha, dimag bhi nahi tha 😂","Dost: Tu itna smart kyu hai? Main: Hasnain ki website use karta hun 😎","Mobile gir gaya to dil toota, charger mila to dil jura ❤️"]; alert(j[Math.floor(Math.random()*j.length)]);}
+  else if(n==14){let s=["Teri yaad me humne chai bhi thandi pee li ❤️","Dil se dil tak baat hai, Hasnain sab ka yaar hai 😎"]; alert(s[Math.floor(Math.random()*s.length)]);}
+  else if(n==15){alert("Mehnat itni khamoshi se karo ke kamyabi shor macha de! 🔥");}
+  else if(n==16){let nm=prompt("Apna naam likho:"); alert(nm+" ka matlab: Bahut Acha Insaan, Sab ka Dost 👑");}
+  else if(n==17){let m=prompt("Apna birth month (1-12):"); alert("Tumhara Star: "+["Capricorn","Aquarius","Pisces","Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius"][m-1]+" ✨");}
+  else if(n==18){alert("Bhavishya: Tum bahut bade aadmi banoge! Hasnain ki dua hai! 🔮");}
+  else if(n==19){let c=["Rock","Paper","Scissors"][Math.floor(Math.random()*3)]; let u=prompt("Rock / Paper / Scissors likho:"); alert("Computer: "+c+" | Tum: "+u);}
+  else if(n==20){let num=Math.floor(Math.random()*10)+1; let g=prompt("1 se 10 me number socho:"); alert(g==num?"JEET GAYE! 🎉 Number "+num+" tha":"Haar gaye! Number "+num+" tha");}
+  else if(n==21){alert("Roz 8 glass pani piyo, Hasnain ki sehat tip! 💪");}
+  else if(n==22){alert("5 waqt Namaz parho, kamyabi milegi! 🤲");}
+  else if(n==23){alert("Aaj Pakistan jeetega! InshaAllah! 🏏🇵🇰");}
+  else if(n==24){let i=0; let t=setInterval(()=>{document.body.innerHTML="<h1 style='color:lime;padding:50px'>HACKING... "+(i+=10)+"%</h1>"; if(i>=100){clearInterval(t); location.reload();}},300);}
+  else if(n==25){alert("Hacker Mode ON... bas mazak hai 😂");}
+  else if(n==26){alert("⚠️ VIRUS DETECTED!... Mazak hai jani 😂😂");}
+  else if(n==27){alert("Bio Idea: 👑 | Karachi Boy | Attitude King | Hasnain Fan 😎");}
+  else if(n==28){let nm=prompt("Naam likho:"); alert("Stylish: ★彡["+nm+"]彡★");}
+  else if(n==29){alert("Status: Zindagi ek game hai, aur main iska PRO player hun! 🎮");}
+  else if(n==30){alert("HASNAIN - Karachi Ka No.1 Coder 👑 | Is website ka malik!");}
+  else if(n==31){alert("Roast: Teri shakal dekh ke WiFi bhi disconnect ho jata hai 😂🔥");}
+  else if(n==32){alert("DP Caption: Smile karo, duniya jalegi! 😎🔥");}
+  else if(n==33){let nm=prompt("PUBG naam:"); alert("PUBG Style: 乡"+nm+"乂丨");}
+  else if(n==34){alert("TikTok Bio: Follow karo, warna Hasnain naraz ho jayega 😂");}
+  else if(n==35){alert("Attitude: Hum jhukte nahi, jhukate hain! 😎");}
+  else if(n==36){alert(Math.random()>0.5?"TRUTH: Apne crush ka naam batao 😍":"DARE: Hasnain ko 5 star do 😂");}
+  else if(n==37){alert("Dosti Test: "+(Math.floor(Math.random()*30)+70)+"% Pakki Dosti! 🤝");}
+  else if(n==38){alert("Sab se wafadar: Tumhara Best Friend! ❤️");}
+  else if(n==39){let m=["Happy 😊","Full Energy 🔥","Thora Thaka 😴","Romantic ❤️"]; alert("Aaj ka Mood: "+m[Math.floor(Math.random()*m.length)]);}
+  else if(n==40){let c=["Green","Black","Red","Blue","White"]; alert("Tumhara Lucky Color: "+c[Math.floor(Math.random()*c.length)]);}
+  else if(n==41){let y=prompt("Birth year:"); alert("Tum is duniya me takreeban "+((2026-y)*365)+" din se ho!");}
+  else if(n==42){alert("Exam me tumhe "+(Math.floor(Math.random()*20)+80)+"% aayenge! Mehnat karo!");}
+  else if(n==43){let s=prompt("Secret likho:"); alert("Secret save ho gaya! Kisi ko mat batana 🤫");}
+  else if(n==44){alert("Prank Msg copy karo: 'Mama ne tumhara rishta pakka kar diya hai 😂'");}
+  else if(n==45){alert("Cricket: Aaj Babar 100 marega! 🏏");}
+  else if(n==46){alert("Tumhara Lucky Day: Jummah (Friday) ✨");}
+  else if(n==47){let c=prompt("Apna naam:"); alert(c+" ka crush tumhe chupke se dekhta hai 😍");}
+  else if(n==48){alert("Best Friend Test: 99% - Tumhara dost sacha hai!");}
+  else if(n==49){alert("VIP Shayari: Hasnain jahan khara ho jaye, wahan mehfil shuru ho jati hai 👑");}
+  else if(n==50){alert("VIP ZONE 👑 Welcome Hasnain! Tum is website ke KING ho!");}
+}
+</script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HASNAIN FUN ZONE - 60 TOOLS</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#000;color:#fff;text-align:center;padding:15px}
+h1{color:#00ff00;font-size:27px;text-shadow:0 0 15px #00ff00}
+p{color:#aaa;margin:8px 0 15px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:600px;margin:auto}
+button{background:#111;border:2px solid #00ff00;color:#fff;padding:14px 5px;border-radius:12px;font-size:14px;font-weight:bold;cursor:pointer}
+button:active{background:#00ff00;color:#000}
+.fun{background:#220022;border-color:#ff00ff !important}
+.footer{margin-top:20px;color:#00ff00;font-weight:bold}
+</style>
+</head>
+<body>
+<h1>HASNAIN FUN ZONE 😂</h1>
+<h1 style="font-size:20px">60 MAZE WALE TOOLS 🔥</h1>
+<p>By Hasnain - Karachi Ka Funny King 👑</p>
+<div class="grid" id="box"></div>
+<div class="footer">Made By HASNAIN ❤️</div>
+<script>
+let tools=[
+"1. Age Calculator","2. Calculator","3. BMI","4. Dice 🎲","5. Coin Flip 🪙","6. Random Number","7. Password Gen 🔑","8. Love Calculator ❤️","9. Lucky Number","10. Days Counter","11. Stopwatch","12. Timer","13. Joke Box 😂","14. Shayari ❤️","15. Quotes ✨","16. Name Meaning","17. Zodiac","18. Future Predictor 🔮","19. Rock Paper Scissors","20. Guess Number","21. Namaz Reminder 🤲","22. Cricket Predictor 🏏","23. Fake Hacking 💻","24. Hacker Typing","25. Fake Virus 😱","26. Insta Bio Maker","27. Stylish Name","28. Whatsapp Status","29. Roast Generator 🔥","30. About Hasnain 👑","31. DP Caption","32. PUBG Name 🎮","33. TikTok Bio","34. Attitude Shayari 😎","35. Truth or Dare","36. Dosti Test 🤝","37. Kaun Wafadar?","38. Aaj Ka Mood","39. Lucky Color","40. Age in Days","41. Exam Predictor 📚","42. Secret Msg 🤫","43. Whatsapp Prank","44. Crush Finder 😍","45. Best Friend Test","46. VIP Shayari","47. Lucky Day","48. PUBG Prank","49. Chappal Predictor 😂","50. VIP Zone 👑","51. Girlfriend Prank 😍","52. Mama Se Bachao 😱","53. Roast Battle 🔥","54. Kaun Chor Hai? 🕵️","55. Ex Ka Msg Prank 💔","56. Kaun Kanjoos? 💸","57. Shadi Kab Hogi? 💍","58. Bhoot Hai? 👻","59. Hasnain Fan Test 👑","60. Sab Se Bara Pagal 😂"
+];
+let box=document.getElementById("box");
+tools.forEach((t,i)=>{
+let b=document.createElement("button"); b.innerText=t;
+if(i>=50) b.className="fun";
+b.onclick=()=>run(i+1); box.appendChild(b);
+});
+function run(n){
+if(n==1){let y=prompt("Birth year:"); if(y) alert("Age: "+(2026-y));}
+else if(n==2){let a=+prompt("Pehla number:"); let b=+prompt("Dusra:"); alert("Jama: "+(a+b));}
+else if(n==3){let w=+prompt("Wazan kg:"); let h=+prompt("Height meter:"); alert("BMI: "+(w/(h*h)).toFixed(1));}
+else if(n==4){alert("Dice: "+(Math.floor(Math.random()*6)+1));}
+else if(n==5){alert(Math.random()>0.5?"Heads":"Tails");}
+else if(n==6){alert("Number: "+(Math.floor(Math.random()*100)+1));}
+else if(n==7){let c="ABCabc123@#$"; let p=""; for(let i=0;i<10;i++) p+=c[Math.floor(Math.random()*c.length)]; alert("Password: "+p);}
+else if(n==8){let a=prompt("Apna naam:"); let b=prompt("Crush ka naam:"); alert(a+" ❤️ "+b+" = "+(Math.floor(Math.random()*41)+60)+"%");}
+else if(n==9){alert("Lucky: "+(Math.floor(Math.random()*99)+1));}
+else if(n==10){alert("Din ginna shuru! Jaldi aayega!");}
+else if(n==11){alert("Stopwatch ON! 10 tak gino 😂");}
+else if(n==12){alert("Timer: 1 min baad pani peena!");}
+else if(n==13){let j=["Teacher: Homework? Bacha: Sir net nahi tha 😂","Mobile gira to dil toota, charger mila to dil jura ❤️","Dost: Tu smart kyu hai? Main: Hasnain ki site use karta hun 😎"]; alert(j[Math.floor(Math.random()*j.length)]);}
+else if(n==14){alert("Teri yaad me chai bhi thandi pee li ❤️");}
+else if(n==15){alert("Mehnat khamoshi se karo, kamyabi shor machayegi 🔥");}
+else if(n==16){let nm=prompt("Naam:"); alert(nm+" = Bahut Acha Insaan 👑");}
+else if(n==17){let m=prompt("Month 1-12:"); alert("Star: "+["Capricorn","Aquarius","Pisces","Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius"][m-1]);}
+else if(n==18){alert("Bhavishya: Tum bade aadmi banoge! 🔮");}
+else if(n==19){let c=["Rock","Paper","Scissors"][Math.floor(Math.random()*3)]; let u=prompt("Rock/Paper/Scissors:"); alert("Computer: "+c);}
+else if(n==20){let num=Math.floor(Math.random()*10)+1; let g=prompt("1-10:"); alert(g==num?"JEET GAYE! "+num:"Haar! Tha "+num);}
+else if(n==21){alert("5 waqt Namaz parho 🤲");}
+else if(n==22){alert("Aaj Pakistan jeetega! 🇵🇰🏏");}
+else if(n==23){let i=0; let t=setInterval(()=>{document.body.innerHTML="<h1 style='color:lime;padding:50px'>HACKING... "+(i+=10)+"%</h1>"; if(i>=100){clearInterval(t); location.reload();}},300);}
+else if(n==24){alert("Hacker Mode ON... mazak hai 😂");}
+else if(n==25){alert("⚠️ VIRUS!... Mazak hai jani 😂");}
+else if(n==26){alert("Bio: 👑 Karachi Boy | Attitude King | Hasnain Fan 😎");}
+else if(n==27){let nm=prompt("Naam:"); alert("★彡["+nm+"]彡★");}
+else if(n==28){alert("Status: Zindagi game hai, main PRO player hun 🎮");}
+else if(n==29){alert("Roast: Teri shakal dekh ke WiFi disconnect ho jata hai 😂🔥");}
+else if(n==30){alert("HASNAIN - Karachi Ka No.1 Coder 👑");}
+else if(n==31){alert("DP Caption: Smile karo, duniya jalegi 😎🔥");}
+else if(n==32){let nm=prompt("PUBG naam:"); alert("乡"+nm+"乂");}
+else if(n==33){alert("TikTok Bio: Follow karo warna Hasnain naraz 😂");}
+else if(n==34){alert("Attitude: Hum jhukte nahi, jhukate hain 😎");}
+else if(n==35){alert(Math.random()>0.5?"TRUTH: Crush ka naam batao 😍":"DARE: Hasnain ko 5 star do 😂");}
+else if(n==36){alert("Dosti: "+(Math.floor(Math.random()*30)+70)+"% Pakki 🤝");}
+else if(n==37){alert("Sab se wafadar: Tumhara Best Friend ❤️");}
+else if(n==38){let m=["Happy 😊","Full Energy 🔥","Thaka 😴","Romantic ❤️"]; alert(m[Math.floor(Math.random()*m.length)]);}
+else if(n==39){let c=["Green","Black","Red","Blue"]; alert("Lucky Color: "+c[Math.floor(Math.random()*c.length)]);}
+else if(n==40){let y=prompt("Birth year:"); alert("Tum "+((2026-y)*365)+" din se ho!");}
+else if(n==41){alert("Exam: "+(Math.floor(Math.random()*20)+80)+"% aayenge!");}
+else if(n==42){let s=prompt("Secret likho:"); alert("Secret save! Kisi ko mat batana 🤫");}
+else if(n==43){alert("Prank Msg: 'Mama ne rishta pakka kar diya 😂' - copy kar ke bhejo!");}
+else if(n==44){let c=prompt("Naam:"); alert(c+" ka crush chupke dekhta hai 😍");}
+else if(n==45){alert("Best Friend: 99% Sacha!");}
+else if(n==46){alert("VIP Shayari: Hasnain jahan khara ho, mehfil shuru 👑");}
+else if(n==47){alert("Lucky Day: Friday ✨");}
+else if(n==48){alert("PUBG Prank: Tumhari ID ban hone wali hai... Mazak hai 😂");}
+else if(n==49){alert("Chappal Predictor: Aaj 2 chappal parne wali hain 😂🩴");}
+else if(n==50){alert("VIP ZONE 👑 Welcome Hasnain! KING ho tum!");}
+else if(n==51){let nm=prompt("Dost ka naam jisko darana hai:"); alert(nm+" ko bhejo: 'Baby tumhari yaad aa rahi hai 😍' - phir uska reaction dekho 😂");}
+else if(n==52){alert("ALERT! Mama aa rahi hain! Mobile chupao! 😱📱 Bhaago!");}
+else if(n==53){let r=["Tu itna slow hai ke kachua bhi tujhe overtake kar le 😂","Teri English sun ke Google Translate bhi haar maan le 😂","Tu jab hasta hai to WiFi bhi ruk jata hai 😂🔥"]; alert(r[Math.floor(Math.random()*r.length)]);}
+else if(n==54){let p=prompt("Doston ke naam comma se likho:"); let arr=p.split(","); alert("CHOR PAKRA GAYA! 🕵️ Chor hai: "+arr[Math.floor(Math.random()*arr.length)]+" 😂");}
+else if(n==55){alert("Prank: 'Ex ne tumhe yaad kiya hai 💔' - dost ko bhejo aur maza dekho!");}
+else if(n==56){let d=prompt("Dost ka naam:"); alert(d+" kanjoos hai "+(Math.floor(Math.random()*40)+60)+"% 😂💸 Chai bhi nahi pilata!");}
+else if(n==57){let a=prompt("Apni age:"); alert("Tumhari shadi "+(Math.floor(Math.random()*10)+2)+" saal baad hogi! 💍 Dulhan/dulha bahut acha hoga!");}
+else if(n==58){alert(Math.random()>0.5?"👻 BHOOT TUMHARE PEECHE HAI! Bhaago!!":"Koi bhoot nahi, tum hi sab se bade bhoot ho 😂👻");}
+else if(n==59){let s=prompt("Hasnain ko kitne star doge 1-5?"); alert(s>=5?"Tum PAKKE Fan ho 👑❤️":"Thora aur pyaar dikhao 😂");}
+else if(n==60){let nm=prompt("Naam:"); alert("Sab se bara pagal: "+nm+" 😂😂😂 Khud hi maan gaya!");}
+}
 </script>
 </body>
 </html>
